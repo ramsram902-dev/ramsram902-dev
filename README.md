@@ -1,16 +1,19 @@
-## Hi there 👋
+# Ramar D
 
-<!--
-**ramsram902-dev/ramsram902-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Instructor and builder of accessible learning tools for visually impaired students.
 
-Here are some ideas to get you started:
+## Ram Accessible Reader
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Use it free: https://ram-accessible-reader-ramsram902-4060.vercel.app/**
+
+A free accessible digital library built for visually impaired learners — fully TalkBack-ready, in Tamil & English:
+
+- **2,329+ free books** — Tamil Nadu State Board school books (Classes 1–12), NCERT textbooks, and the complete Thirukkural with commentary
+- **Previous Year Question Papers** for 96+ competitive exams (TNPSC, TRB, UPSC, SSC, Banking, Railway & more) with Study Mode and timed Test Mode
+- **Ram AI** study assistant, **Read Aloud**, and line-by-line / page-by-page screen-reader navigation
+- 100% free, no ads, works in any browser — nothing to install
+
+Repository: https://github.com/ramsram902-dev/Ram-accessible-reader
+
+## Other repositories
+- https://github.com/ramsram902-dev/genz-browser — GenZ Browser, an accessible Android browser (update channel)
