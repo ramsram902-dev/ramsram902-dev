@@ -7,6 +7,8 @@ Computer Instructor and builder of accessible learning tools for visually impair
 **Use it free: https://ram-accessible-reader-ramsram902-4060.vercel.app/**
 
 **Launching on Product Hunt on December 1, 2026: https://www.producthunt.com/products/ram-accessible-reader?launch=ram-accessible-reader**
+- **Android APK (APKPure): https://apkpure.com/ram-accessible-reader/com.ramaccessiblereader.app**
+- **Windows desktop app (EXE): https://drive.google.com/uc?id=1gcF_d04owAASbmpssSi5jfVe3fXhp98s&export=download**
 
 A free accessible digital library built for visually impaired learners — fully TalkBack-ready, in Tamil & English:
 
