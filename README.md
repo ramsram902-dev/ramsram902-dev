@@ -6,6 +6,8 @@ Computer Instructor and builder of accessible learning tools for visually impair
 
 **Use it free: https://ram-accessible-reader-ramsram902-4060.vercel.app/**
 
+**Launching on Product Hunt on December 1, 2026: https://www.producthunt.com/products/ram-accessible-reader?launch=ram-accessible-reader**
+
 A free accessible digital library built for visually impaired learners — fully TalkBack-ready, in Tamil & English:
 
 - **2,329+ free books** — Tamil Nadu State Board school books (Classes 1–12), NCERT textbooks, and the complete Thirukkural with commentary
